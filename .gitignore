@@ -1,0 +1,48 @@
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+*.temp
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+
+# Environnements de développement
+.vscode/
+.idea/
+.vs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers de sauvegarde et bases locales
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers Excel temporaires
+~$*.xlsx
+~$*.xls
+
+# Fichiers Python générés
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,101 @@
+﻿CityID,CityName,Region,Country
+1,Ibadan,Oyo,Nigeria
+2,Paris,Ile-de-France,France
+3,Kaolack,Kaolack,Senegal
+4,Dresden,Saxony,Germany
+5,Dallas,Texas,United States
+6,Houston,Texas,United States
+7,New York,New York,United States
+8,Lille,Hauts-de-France,France
+9,Kaffrine,Kaffrine,Senegal
+10,Berlin,Berlin,Germany
+11,Korhogo,Poro,Cote d'Ivoire
+12,Kedougou,Kedougou,Senegal
+13,Takoradi,Western,Ghana
+14,Oxford,England,United Kingdom
+15,Ziguinchor,Ziguinchor,Senegal
+16,Nuremberg,Bavaria,Germany
+17,Munich,Bavaria,Germany
+18,Rouen,Normandie,France
+19,Los Angeles,California,United States
+20,Abidjan,Abidjan,Cote d'Ivoire
+21,Sunyani,Bono,Ghana
+22,Kaduna,Kaduna,Nigeria
+23,Gagnoa,Goh,Cote d'Ivoire
+24,Grenoble,Auvergne-Rhone-Alpes,France
+25,Cologne,North Rhine-Westphalia,Germany
+26,Sheffield,England,United Kingdom
+27,Leipzig,Saxony,Germany
+28,Marrakech,Marrakech-Safi,Morocco
+29,Bremen,Bremen,Germany
+30,Dakar,Dakar,Senegal
+31,Nantes,Pays de la Loire,France
+32,Frankfurt,Hesse,Germany
+33,Manchester,England,United Kingdom
+34,Abuja,Federal Capital Territory,Nigeria
+35,Toulouse,Occitanie,France
+36,Port Harcourt,Rivers,Nigeria
+37,Daloa,Haut-Sassandra,Cote d'Ivoire
+38,Diourbel,Diourbel,Senegal
+39,Tambacounda,Tambacounda,Senegal
+40,Montpellier,Occitanie,France
+41,Oujda,Oriental,Morocco
+42,Rennes,Bretagne,France
+43,San Pedro,San Pedro,Cote d'Ivoire
+44,Tangier,Tanger-Tetouan-Al Hoceima,Morocco
+45,Phoenix,Arizona,United States
+46,Marseille,Provence-Alpes-Cote d'Azur,France
+47,Newcastle,England,United Kingdom
+48,Saint-Louis,Saint-Louis,Senegal
+49,Leeds,England,United Kingdom
+50,Freiburg,Baden-Wurttemberg,Germany
+51,Seattle,Washington,United States
+52,Louga,Louga,Senegal
+53,Fes,Fes-Meknes,Morocco
+54,Meknes,Fes-Meknes,Morocco
+55,Bouake,Gbeke,Cote d'Ivoire
+56,Bordeaux,Nouvelle-Aquitaine,France
+57,Detroit,Michigan,United States
+58,San Francisco,California,United States
+59,Nice,Provence-Alpes-Cote d'Azur,France
+60,Atlanta,Georgia,United States
+61,Sedhiou,Sedhiou,Senegal
+62,Enugu,Enugu,Nigeria
+63,Nottingham,England,United Kingdom
+64,Bonn,North Rhine-Westphalia,Germany
+65,Birmingham,England,United Kingdom
+66,Tamale,Northern,Ghana
+67,Tetouan,Tanger-Tetouan-Al Hoceima,Morocco
+68,Agadir,Souss-Massa,Morocco
+69,Glasgow,Scotland,United Kingdom
+70,Fatick,Fatick,Senegal
+71,Boston,Massachusetts,United States
+72,Hamburg,Hamburg,Germany
+73,Dijon,Bourgogne-Franche-Comte,France
+74,Benin City,Edo,Nigeria
+75,Cardiff,Wales,United Kingdom
+76,Kano,Kano,Nigeria
+77,Hanover,Lower Saxony,Germany
+78,Miami,Florida,United States
+79,Strasbourg,Grand Est,France
+80,Chicago,Illinois,United States
+81,Denver,Colorado,United States
+82,Cape Coast,Central,Ghana
+83,Dusseldorf,North Rhine-Westphalia,Germany
+84,Edinburgh,Scotland,United Kingdom
+85,Liverpool,England,United Kingdom
+86,Accra,Greater Accra,Ghana
+87,Rabat,Rabat-Sale-Kenitra,Morocco
+88,Casablanca,Casablanca-Settat,Morocco
+89,Matam,Matam,Senegal
+90,Kumasi,Ashanti,Ghana
+91,Lagos,Lagos,Nigeria
+92,Lyon,Auvergne-Rhone-Alpes,France
+93,Man,Tonkpi,Cote d'Ivoire
+94,Thies,Thies,Senegal
+95,Bristol,England,United Kingdom
+96,Yamoussoukro,Yamoussoukro,Cote d'Ivoire
+97,Kolda,Kolda,Senegal
+98,Stuttgart,Baden-Wurttemberg,Germany
+99,Portland,Oregon,United States
+100,London,England,United Kingdom

@@ -1,0 +1,101 @@
+﻿EmployeeID,EmployeeName,Department,HireDate,ManagerID
+1,Margaud Rousseau,Customer Service,2022-04-29,
+2,Roland Benoit,Logistics,2026-01-22,
+3,Augustin Letellier,Sales,2019-12-20,
+4,Marguerite du Pascal,Logistics,2025-08-13,
+5,Tristan-Alain Gallet,Finance,2024-02-06,
+6,Roland Lefebvre,Marketing,2023-07-29,
+7,Alexandria Joseph,Logistics,2023-12-16,
+8,Colette Gaudin,Operations,2019-02-23,
+9,Juliette du Chauveau,Procurement,2020-08-10,
+10,Nicole Bodin,Marketing,2018-11-05,
+11,Emmanuelle Traore,Procurement,2020-12-04,3
+12,Auguste Launay de Robin,Marketing,2023-11-23,5
+13,Alfred-Timothée Weber,Operations,2021-01-07,1
+14,Alexandrie Gros,Procurement,2018-12-02,3
+15,Camille Renaud,Procurement,2019-07-08,4
+16,Denis Martineau,IT,2020-01-02,2
+17,Margaret Marion,Finance,2020-05-17,1
+18,Clémence Merle-Renard,IT,2021-07-26,2
+19,Augustin Gonzalez-Boulanger,Customer Service,2024-08-21,2
+20,Zoé Dos Santos,Operations,2023-11-22,6
+21,Franck Paul,Customer Service,2023-11-08,6
+22,Chantal Lamy,Logistics,2020-12-22,4
+23,Céline Bertin,Procurement,2019-07-26,4
+24,Guillaume de la Mahe,Logistics,2026-06-01,6
+25,David de la Gomes,Finance,2026-05-15,6
+26,Patrick Adam-Arnaud,Finance,2019-09-22,4
+27,Denis Richard Le Gonzalez,Operations,2018-08-04,4
+28,Isabelle Leduc,Marketing,2022-06-10,2
+29,Julien Delahaye,IT,2026-08-24,1
+30,Anouk Maurice,IT,2022-11-22,1
+31,Jean Girard,Logistics,2023-08-09,4
+32,Christiane-Margot Jean,Marketing,2018-01-14,5
+33,Mathilde-Martine Lagarde,Sales,2026-05-14,5
+34,Hélène Delaunay,Procurement,2023-01-10,1
+35,Patrick Lacroix,Finance,2025-10-31,3
+36,Marine-Susanne Gérard,Marketing,2021-10-14,6
+37,Capucine du Bazin,Customer Service,2019-03-20,5
+38,Stéphane Gérard,Sales,2019-06-13,10
+39,Isaac Duval-Henry,Finance,2019-04-03,7
+40,Victor Guillaume-Girard,Marketing,2019-10-27,10
+41,Noël Boulanger,Finance,2021-03-12,9
+42,Amélie Colin,IT,2022-06-05,7
+43,Laurence Hardy,Logistics,2022-11-27,6
+44,Émile Lecomte,IT,2020-05-16,9
+45,Éric Dumas,Procurement,2020-11-23,1
+46,Roger Guillet,Customer Service,2022-03-29,5
+47,Margot du Lopez,Sales,2023-03-07,10
+48,Stéphane de Menard,Finance,2026-03-02,8
+49,Rémy Benard,Marketing,2025-06-24,1
+50,Emmanuelle du Maurice,Finance,2020-11-18,2
+51,Frédéric Marie,Logistics,2025-03-21,3
+52,Éléonore Joly-Mallet,Marketing,2018-12-03,1
+53,Adèle de la Cohen,Logistics,2019-02-25,5
+54,Catherine Ferrand,Operations,2021-12-11,2
+55,Maurice Devaux,Operations,2023-02-18,8
+56,Théophile-Richard Vaillant,Procurement,2022-03-11,9
+57,Adélaïde Philippe-Hebert,Operations,2022-09-26,1
+58,Hortense Devaux,IT,2020-02-06,8
+59,Frédéric Guillaume,IT,2025-07-30,2
+60,Xavier Deschamps,Customer Service,2022-07-15,6
+61,Denise Schneider,Customer Service,2024-03-25,4
+62,Manon Martinez,Sales,2025-06-24,7
+63,Agathe Garcia,Operations,2023-06-17,3
+64,Joseph Lebrun-Delahaye,Finance,2026-08-21,8
+65,Christelle de la Aubry,Marketing,2019-09-21,7
+66,Pierre Leroy,Procurement,2021-01-18,8
+67,Hortense-Margot Boyer,Marketing,2020-04-26,4
+68,Laurence Marin-Leduc,Customer Service,2020-10-28,7
+69,Véronique Guyon,Finance,2024-01-10,8
+70,Nicolas Muller-Guichard,Customer Service,2025-04-02,7
+71,Benoît Lebrun de la Fabre,Marketing,2018-07-27,8
+72,Agnès Weber,Finance,2024-12-28,7
+73,Virginie Bonnet,Logistics,2024-10-31,2
+74,Gabriel de Roussel,Logistics,2019-03-06,8
+75,Bernadette Duval,Logistics,2023-08-28,8
+76,Geneviève Michel,Procurement,2022-03-02,6
+77,Emmanuelle Pages,IT,2019-12-10,2
+78,Gilbert de Rolland,Procurement,2026-04-19,10
+79,Astrid Turpin,Sales,2018-02-22,9
+80,Patrick de la Leroy,Operations,2025-01-17,2
+81,René Blin,Sales,2020-05-02,10
+82,Aimé Renault,Procurement,2024-04-24,1
+83,Christelle de Martel,IT,2020-06-13,5
+84,Louis Vidal,Sales,2022-08-07,4
+85,Lucy Rodriguez,IT,2023-01-30,3
+86,Laetitia Martel,Customer Service,2022-02-24,5
+87,Jules Lebrun,Procurement,2019-01-12,9
+88,Margot Lucas,Marketing,2018-05-30,4
+89,Geneviève Jacob,IT,2025-07-04,1
+90,Célina Dumont de Lebreton,Finance,2020-09-14,10
+91,Thierry Barre,Customer Service,2026-02-10,2
+92,Aimée Rey-Bouvier,Procurement,2023-06-17,4
+93,René Perrin,Logistics,2025-01-19,7
+94,Julie Lopes-Lebrun,Operations,2025-05-29,6
+95,Sophie Bernier,Finance,2019-05-09,2
+96,Julie Cousin,Operations,2021-02-26,2
+97,Hugues Bertin,Finance,2018-12-12,6
+98,Aurélie Lemaître,Sales,2023-07-18,3
+99,Valérie Guyot,Marketing,2018-03-01,7
+100,Diane-Anaïs Ferreira,Finance,2024-09-11,4

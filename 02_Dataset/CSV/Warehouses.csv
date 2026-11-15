@@ -1,0 +1,21 @@
+﻿WarehouseID,WarehouseName,CityID,Capacity
+1,Warehouse 001 - San Francisco,58,39430
+2,Warehouse 002 - Lille,8,30354
+3,Warehouse 003 - Nantes,31,19834
+4,Warehouse 004 - Stuttgart,98,8020
+5,Warehouse 005 - Marrakech,28,23319
+6,Warehouse 006 - Bremen,29,6327
+7,Warehouse 007 - Liverpool,85,14163
+8,Warehouse 008 - Los Angeles,19,44655
+9,Warehouse 009 - Chicago,80,33513
+10,Warehouse 010 - Tangier,44,30710
+11,Warehouse 011 - Rabat,87,17046
+12,Warehouse 012 - Hanover,77,45451
+13,Warehouse 013 - Diourbel,38,44327
+14,Warehouse 014 - Marseille,46,10940
+15,Warehouse 015 - Grenoble,24,34007
+16,Warehouse 016 - Korhogo,11,15350
+17,Warehouse 017 - Rennes,42,11501
+18,Warehouse 018 - Cape Coast,82,36809
+19,Warehouse 019 - Glasgow,69,24365
+20,Warehouse 020 - Rouen,18,15287
