@@ -1,6 +1,6 @@
 # Analyse des performances commerciales d'un site e-commerce
 
-**Un projet de SQL Server et de Business Intelligence consacré à l'analyse des performances commerciales d'un site e-commerce, du comportement des clients, de la rentabilité des produits, des opérations de paiement, de la logistique et de la gestion des stocks.**
+Un projet de SQL Server et de Business Intelligence consacré à l'analyse des performances commerciales d'un site e-commerce, du comportement des clients, de la rentabilité des produits, des opérations de paiement, de la logistique et de la gestion des stocks.
 
 ---
 
@@ -12,13 +12,13 @@ Les entreprises du secteur du commerce électronique génèrent d'importants vol
 
 Sans une approche analytique structurée, l'exploitation de ces données pour en extraire des informations pertinentes peut s'avérer complexe. Les entreprises ont besoin de données fiables pour suivre leurs performances, identifier les tendances, comprendre le comportement des clients, optimiser leurs opérations et soutenir leurs décisions stratégiques.
 
-Ce projet simule un environnement de données e-commerce réel et utilise **Microsoft SQL Server** pour construire une base de données relationnelle, gérer les données transactionnelles, réaliser des analyses métier avancées et optimiser les requêtes SQL.
+Ce projet simule un environnement de données e-commerce et utilise **Microsoft SQL Server** pour construire une base de données relationnelle, gérer les données transactionnelles, réaliser des analyses métier avancées et optimiser les requêtes SQL.
 
 ### Objectifs du projet
 
 Les principaux objectifs sont les suivants :
 
-- Concevoir et implémenter une base de données relationnelle composée de 16 tables interconnectées.
+- Concevoir et implémenter une base de données relationnelle composée de 16 tables.
 - Générer des jeux de données synthétiques réalistes à l'aide de Python.
 - Garantir la cohérence des clés primaires et étrangères entre les différents jeux de données.
 - Importer et gérer les données dans SQL Server.
@@ -48,7 +48,7 @@ Les principaux objectifs sont les suivants :
 
 ## 3. Architecture de la base de données
 
-Le projet repose sur une base de données relationnelle nommée **EcommerceAnalyticsDB**, composée de 16 tables interconnectées.
+Le projet repose sur une base de données relationnelle nommée **EcommerceAnalyticsDB**, composée de 16 tables.
 
 Cette base modélise les principales activités opérationnelles d'une entreprise de commerce électronique.
 
@@ -74,7 +74,7 @@ La base de données respecte les principes de conception des bases de données r
 - Les clés étrangères assurent l'intégrité référentielle entre les tables liées.
 - Les relations relient les tables transactionnelles aux dimensions métier correspondantes.
 - Les types de données et les contraintes garantissent la cohérence des données.
-- Les index non clusterisés et composites améliorent les performances des requêtes.
+- Les index non clusterisés et composites contribuent à améliorer les performances des requêtes.
 
 **Décision technique importante :** tous les identifiants des clés primaires sont générés directement avec Python avant l'exportation des fichiers CSV. SQL Server ne génère donc pas ces identifiants à l'aide de `IDENTITY(1,1)`. Les identifiants générés sont également utilisés pour garantir la cohérence des clés étrangères entre les différents jeux de données.
 
@@ -138,7 +138,7 @@ Pour plus de détails, consultez la [documentation sur la génération des donn�
 
 La partie analytique est divisée en neuf missions SQL orientées métier, couvrant différents aspects des performances d'une entreprise e-commerce.
 
-Chaque mission répond à une problématique métier spécifique et vise à produire des informations exploitables pour la prise de décision.
+Une première étape d'exploration de la base de données permet de comprendre sa structure et le contenu des tables avant de réaliser les analyses.
 
 ### Missions d'analyse
 
@@ -262,14 +262,21 @@ Pour plus d'informations, consultez la [documentation sur l'optimisation des req
 Le repository est organisé en cinq sections principales afin de séparer la configuration de la base de données, la génération des données, les analyses métier, l'optimisation et la documentation.
 
 ```text
-Ecommerce-Sales-Performance/
+SQL-Ecommerce-Sales-Performance/
 
     01_Database_Setup/
-        Scripts SQL de création de la base de données
+        01_Create_Database.sql
+        02_Create_Tables.sql
+        03_Create_Constraints.sql
+        04_Create_Indexes.sql
+        05_Load_Data_From_CSV.sql
+        Contrôle_Global_Database.sql
+        Vider_lignes.sql
         
-    02_Dataset/
+    2_Dataset/
         CSV/
-
+            16 fichiers CSV
+            
         Generation/
             config.py
             export_csv.py
@@ -294,13 +301,14 @@ Ecommerce-Sales-Performance/
         10_Inventory_Analysis.sql
         
     04_Query_Optimization/
-        Scripts SQL d'optimisation
+        01_Query_Optimization.sql
         
     05_Documentation/
-        Database_Schema.md
+        Business_Analysis.md
         Data_Dictionary.md
         Data_Generation.md
-        Business_Analysis.md
+        Data_Model.png
+        Database_Schema.md
         Query_Optimization.md
         
     .gitignore
@@ -324,12 +332,14 @@ Les étapes suivantes décrivent le processus général permettant de reproduire
 ### Étape 1 : Cloner le repository
 
 ```bash
-git clone https://github.com/BabouDiouf/Ecommerce-Sales-Performance.git
+git clone https://github.com/BabouDiouf/SQL-Ecommerce-Sales-Performance.git
 
-cd Ecommerce-Sales-Performance
+cd SQL-Ecommerce-Sales-Performance
 ```
 
 ### Étape 2 : Configurer l'environnement Python
+
+Créer un environnement virtuel :
 
 ```bash
 python -m venv venv
@@ -337,8 +347,8 @@ python -m venv venv
 
 Activer l'environnement sous Windows :
 
-```bash
-venv\Scripts\activate
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
 Installer les dépendances Python nécessaires :
@@ -361,17 +371,24 @@ Exécuter le script principal de génération :
 python main.py
 ```
 
-Les jeux de données générés seront exportés au format CSV.
+Les jeux de données seront exportés au format CSV dans le dossier `02_Dataset/CSV/`.
 
-### Étape 4 : Créer la base de données SQL Server
+### Étape 4 : Créer et configurer la base de données SQL Server
 
-Ouvrir SQL Server Management Studio et exécuter les scripts de création de la base disponibles dans :
+Ouvrir SQL Server Management Studio et exécuter les scripts de création disponibles dans :
 
 ```text
 01_Database_Setup/
 ```
 
-Créer une base de données nommée :
+Respecter l'ordre logique des scripts :
+
+1. `01_Create_Database.sql`
+2. `02_Create_Tables.sql`
+3. `03_Create_Constraints.sql`
+4. `04_Create_Indexes.sql`
+
+La base de données créée porte le nom :
 
 ```sql
 EcommerceAnalyticsDB
@@ -379,9 +396,15 @@ EcommerceAnalyticsDB
 
 ### Étape 5 : Charger les fichiers CSV
 
-Importer les jeux de données CSV générés dans les tables SQL Server correspondantes.
+Exécuter le script :
 
-Veiller à respecter l'ordre de chargement qui tient compte des dépendances entre les clés étrangères des différentes tables.
+```text
+01_Database_Setup/05_Load_Data_From_CSV.sql
+```
+
+Vérifier les chemins d'accès aux fichiers CSV dans le script et les adapter à l'emplacement local du repository si nécessaire.
+
+Respecter l'ordre de chargement défini dans le script afin de tenir compte des dépendances entre les clés étrangères des différentes tables.
 
 ### Étape 6 : Exécuter les scripts d'analyse métier
 
@@ -391,14 +414,14 @@ Ouvrir les scripts SQL disponibles dans :
 03_Business_Analysis/
 ```
 
-Exécuter les différentes missions analytiques sur la base de données `EcommerceAnalyticsDB`.
+Commencer par l'exploration de la base, puis exécuter les différentes missions analytiques sur `EcommerceAnalyticsDB`.
 
 ### Étape 7 : Appliquer l'optimisation des requêtes
 
-Exécuter les scripts disponibles dans :
+Exécuter le script disponible dans :
 
 ```text
-04_Query_Optimization/
+04_Query_Optimization/01_Query_Optimization.sql
 ```
 
 Évaluer les plans d'exécution des requêtes et les statistiques de performance avant et après la mise en place des stratégies d'indexation.
@@ -411,10 +434,10 @@ Le projet produit plusieurs livrables techniques et analytiques :
 
 | Livrable | Description |
 |---|---|
-| Base de données relationnelle | Une base SQL Server composée de 16 tables interconnectées |
-| Jeux de données synthétiques | Fichiers CSV générés avec Python |
+| Base de données relationnelle | Une base SQL Server composée de 16 tables |
+| Jeux de données synthétiques | 16 fichiers CSV générés avec Python |
 | Validation des données | Contrôles automatisés des jeux de données générés |
-| Analyses métier | Neuf missions d'analyse SQL |
+| Analyses métier | Neuf missions d'analyse SQL, précédées d'une exploration de la base |
 | Optimisation SQL | 22 index implémentés |
 | Documentation technique | Schéma de la base de données, dictionnaire des données et documentation du projet |
 
@@ -436,13 +459,15 @@ La documentation technique détaillée est disponible dans le dossier `05_Docume
 | [Génération des données](05_Documentation/Data_Generation.md) | Processus de génération Python et validation des données |
 | [Analyses métier](05_Documentation/Business_Analysis.md) | Missions analytiques et enseignements métier |
 | [Optimisation des requêtes](05_Documentation/Query_Optimization.md) | Stratégies d'indexation et évaluation des performances des requêtes |
+
 ---
 
 ## 12. Compétences démontrées
 
-À travers ce projet, les compétences suivantes sont mises en pratique :
+À travers ce projet, les compétences suivantes sont mises en pratique.
 
 **SQL et gestion des bases de données**
+
 - Conception de bases de données relationnelles.
 - Administration de bases de données SQL Server.
 - Requêtes SQL complexes.
@@ -450,6 +475,7 @@ La documentation technique détaillée est disponible dans le dossier `05_Docume
 - Optimisation des requêtes et indexation.
 
 **Analyse de données**
+
 - Analyse exploratoire des données.
 - Développement de KPI.
 - Suivi des performances métier.
@@ -457,6 +483,7 @@ La documentation technique détaillée est disponible dans le dossier `05_Docume
 - Analyse commerciale et opérationnelle.
 
 **Python et ingénierie des données**
+
 - Génération automatisée de données synthétiques.
 - Programmation Python modulaire.
 - Traitement des données CSV.
@@ -464,6 +491,7 @@ La documentation technique détaillée est disponible dans le dossier `05_Docume
 - Gestion de l'intégrité référentielle.
 
 **Pratiques professionnelles**
+
 - Organisation structurée des projets.
 - Scripts réutilisables.
 - Documentation technique.
@@ -491,6 +519,7 @@ Les évolutions possibles du projet comprennent :
 Data Analyst en devenir | Business Intelligence
 
 Centres d'intérêt techniques :
+
 - SQL Server
 - Python
 - Power BI
