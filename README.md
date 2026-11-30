@@ -1,12 +1,12 @@
 # Analyse des performances commerciales d'un site e-commerce
 
+📊 **Présentation PowerPoint :** [Consulter la présentation compléte du projet](./_Pr%C3%A9sentation_du_Projet.pdf)
+
 Un projet de SQL Server et de Business Intelligence consacré à l'analyse des performances commerciales d'un site e-commerce, du comportement des clients, de la rentabilité des produits, des opérations de paiement, de la logistique et de la gestion des stocks.
 
 ---
 
 ## 1. Présentation du projet
-
-📊 **Présentation PowerPoint :** [Consulter la présentation du projet](./_Pr%C3%A9sentation_du_Projet.pdf)
 
 ### Contexte métier
 
