@@ -6,7 +6,7 @@ Un projet de SQL Server et de Business Intelligence consacré à l'analyse des p
 
 ## 1. Présentation du projet
 
-📊 **Présentation PowerPoint :** [Consulter la présentation du projet](./_Pr%C3%A9sentation_du_Projet.pptx)
+📊 **Présentation PowerPoint :** [Consulter la présentation du projet](./_Pr%C3%A9sentation_du_Projet.pdf)
 
 ### Contexte métier
 
